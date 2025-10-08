@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Movie Flix Africa</title>
+  <meta name="description" content="Movie Flix Africa — African films and shorts. Contact us via WhatsApp or email for access." />
+  <style>
+    :root{
+      --bg:#f6fbff;
+      --card:#ffffff;
+      --primary:#0d6efd; /* vivid blue */
+      --accent:#9aa7b0;  /* silver/gray */
+      --gold:#ffb300;
+      --muted:#425563;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial;background:var(--bg);color:var(--muted);-webkit-font-smoothing:antialiased;}
+    .wrap{max-width:1100px;margin:28px auto;padding:18px;}
+    header{display:flex;gap:18px;align-items:center}
+    .logo{width:74px;height:74px;border-radius:12px;background:linear-gradient(135deg,var(--primary),#60a3bc);display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:20px}
+    h1{color:#072a4f;margin:0;font-size:1.6rem}
+    p.lead{color:var(--muted);margin:6px 0 14px}
+    .hero{background:linear-gradient(90deg,rgba(13,110,253,0.06),rgba(96,163,188,0.03));padding:18px;border-radius:12px;margin-top:16px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--primary);color:#fff;font-weight:700;text-decoration:none;margin-top:8px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:18px}
+    .card{background:var(--card);border-radius:12px;box-shadow:0 6px 22px rgba(10,20,30,0.06);padding:10px;overflow:hidden}
+    .poster{width:100%;height:320px;object-fit:cover;border-radius:8px;background:#e9f2ff}
+    .title{color:#072a4f;font-weight:700;margin:10px 0 6px}
+    .desc{font-size:0.95rem;color:var(--muted);min-height:46px}
+    .meta{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+    .small{font-size:0.9rem;color:var(--accent)}
+    footer{margin-top:28px;text-align:center;color:#7a8aa0;font-size:0.95rem;padding:18px}
+    .how{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+    .step{background:#fff;border-radius:10px;padding:12px;width:220px;box-shadow:0 6px 18px rgba(10,20,30,0.04);text-align:left}
+    @media (max-width:640px){.poster{height:220px}.logo{width:60px;height:60px;font-size:18px}h1{font-size:1.2rem}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">MF</div>
+      <div>
+        <h1>Movie Flix Africa</h1>
+        <div class="small">Stream African stories & local films — request access via WhatsApp or email</div>
+      </div>
+    </header>
+
+    <div class="hero">
+      <p class="lead"><strong>Enjoy a curated selection of African films.</strong> For access and pricing, message us on WhatsApp or email. We’ll reply with viewing instructions.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a class="btn" href="https://wa.me/264818437787" target="_blank">WhatsApp: 0818437787</a>
+        <a class="btn" href="mailto:careerboostnam@gmail.com" style="background:#fff;color:var(--primary);border:1px solid rgba(13,110,253,0.12)">Email: careerboostnam@gmail.com</a>
+      </div>
+    </div>
+
+    <h2 style="color:#072a4f;margin-top:22px">Featured Films</h2>
+    <div class="grid" id="moviesGrid">
+      <!-- 1 -->
+      <div class="card">
+        <img class="poster" src="poster1.jpg" alt="Journey Home poster (replace)">
+        <div class="title">Journey Home</div>
+        <div class="desc">A moving documentary exploring family, work and community across Namibia.</div>
+        <div class="meta">
+          <div class="small">90 min • Documentary</div>
+          <a class="btn" href="mailto:careerboostnam@gmail.com?subject=Access%20to%20Journey%20Home">Request Access</a>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="card">
+        <img class="poster" src="poster2.jpg" alt="Windhoek Nights poster (replace)">
+        <div class="title">Windhoek Nights</div>
+        <div class="desc">A gripping drama about ambition, relationships and the city that never sleeps.</div>
+        <div class="meta">
+          <div class="small">110 min • Drama</div>
+          <a class="btn" href="https://wa.me/264818437787?text=I%20want%20access%20to%20Windhoek%20Nights">Request Access</a>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="card">
+        <img class="poster" src="poster3.jpg" alt="Namibian Shorts poster (replace)">
+        <div class="title">Namibian Shorts</div>
+        <div class="desc">A collection of short films celebrating local voices and new filmmakers.</div>
+        <div class="meta">
+          <div class="small">40 min • Shorts</div>
+          <a class="btn" href="mailto:careerboostnam@gmail.com?subject=Access%20to%20Namibian%20Shorts">Request Access</a>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="card">
+        <img class="poster" src="poster4.jpg" alt="Stories of the Coast poster (replace)">
+        <div class="title">Stories of the Coast</div>
+        <div class="desc">A beautiful cinematic journey along Namibia’s coast — tales of resilience and hope.</div>
+        <div class="meta">
+          <div class="small">72 min • Drama</div>
+          <a class="btn" href="https://wa.me/264818437787?text=I%20want%20access%20to%20Stories%20of%20the%20Coast">Request Access</a>
+        </div>
+      </div>
+    </div>
+
+    <section style="margin-top:20px">
+      <h2 style="color:#072a4f">How it works</h2>
+      <div class="how">
+        <div class="step">
+          <strong>1. Choose a movie</strong>
+          <p style="margin:8px 0 0;color:var(--muted)">Browse the featured films and pick the one you want to watch.</p>
+        </div>
+        <div class="step">
+          <strong>2. Request access</strong>
+          <p style="margin:8px 0 0;color:var(--muted)">Message us on WhatsApp or email with the film title and we’ll send viewing details.</p>
+        </div>
+        <div class="step">
+          <strong>3. Watch & enjoy</strong>
+          <p style="margin:8px 0 0;color:var(--muted)">We’ll provide a secure link or instructions to access the film.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:20px" class="card">
+      <h3 style="color:#072a4f">Contact & support</h3>
+      <p style="color:var(--muted)">For bulk requests, screenings, or filmmaker submissions email: <a href="mailto:careerboostnam@gmail.com">careerboostnam@gmail.com</a> or WhatsApp: <a href="https://wa.me/264818437787">0818437787</a>.</p>
+    </section>
+
+    <footer>
+      <div>Movie Flix Africa • Curated African films</div>
+      <div style="margin-top:8px;color:#9aa7b0">© Movie Flix Africa — present stories responsibly.</div>
+    </footer>
+  </div>
+
+  <!-- Optional: small script to replace missing poster images with placeholders -->
+  <script>
+    document.querySelectorAll('.poster').forEach(img => {
+      img.onerror = () => {
+        img.src = 'https://via.placeholder.com/640x360/0d6efd/ffffff?text=Poster+Image';
+      };
+    });
+  </script>
+</body>
+</html>
